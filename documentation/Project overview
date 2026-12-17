@@ -1,0 +1,78 @@
+# Project Overview
+
+## 1. Introduction
+
+The Jira IT Help Desk project uses Jira Service Management Cloud to
+demonstrate how an organization can receive and manage employee IT
+support requests in one centralized system.
+
+Employees can submit issues through a customer portal. IT technicians
+can then review requests, assign work, communicate with users, document
+troubleshooting, and record resolutions.
+
+## 2. Project Information
+
+  Item                Details
+  ------------------- ----------------------------------
+  Platform            Jira Service Management Cloud
+  Jira project name   IT Service Project
+  Project purpose     Internal IT Help Desk simulation
+  Project template    IT Service Management
+  Current status      In progress
+
+## 3. Objectives
+
+-   Learn the basic structure of a service management project.
+-   Create request types for common IT support categories.
+-   Understand the employee and technician experience.
+-   Practice the ticket lifecycle.
+-   Keep clear records of technical investigation and resolution.
+
+## 4. Request Types Created
+
+  -----------------------------------------------------------------------
+  Request type                        Description
+  ----------------------------------- -----------------------------------
+  Hardware Support                    Report computer and
+                                      hardware-related problems.
+
+  Software Support                    Report software errors, application
+                                      issues, and installation requests.
+
+  Network Support                     Report Wi-Fi, internet, and network
+                                      connectivity issues.
+
+  Printer Support                     Report printer installation,
+                                      connection, and printing problems.
+
+  Account Access                      Report login problems, password
+                                      resets, and account-access issues.
+  -----------------------------------------------------------------------
+
+## 5. Typical Roles
+
+### Employee / Customer
+
+-   Opens the customer portal.
+-   Selects the appropriate request type.
+-   Describes the issue and provides relevant details.
+-   Adds screenshots or attachments when useful.
+-   Responds to technician questions and confirms the outcome.
+
+### IT Support Technician
+
+-   Reviews new requests.
+-   Checks urgency and business impact.
+-   Assigns or accepts tickets.
+-   Investigates the issue.
+-   Records internal notes and customer-facing updates separately.
+-   Documents the resolution and completes the workflow transition.
+
+## 6. Project Scope
+
+This project focuses on basic IT Help Desk operations: request intake,
+ticket handling, troubleshooting documentation, and resolution.
+
+Advanced features such as service-level agreements, automation,
+knowledge base configuration, and complex escalation paths are future
+improvements, not assumed to be configured.
