@@ -54,18 +54,6 @@ Detailed project documentation is available in the `documentation` folder:
 - [Ticket Management Workflow](documentation/ticket-management-workflow.md)
 - [Troubleshooting Guide](documentation/troubleshooting.md)
 
-## Screenshots
-
-Screenshots documenting the Jira setup and configuration will be added to the `screenshots` folder.
-
-## Future Improvements
-
-- Configure ticket priorities and SLAs.
-- Practice ticket assignment and escalation.
-- Create additional sample incidents and service requests.
-- Build a knowledge base for common IT issues.
-- Document completed troubleshooting scenarios.
-
 ## Disclaimer
 
 This is a personal learning project created for IT Support and Help Desk practice. It is not a production IT service desk environment.
