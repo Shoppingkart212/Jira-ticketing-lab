@@ -1,0 +1,110 @@
+# Troubleshooting Notes
+
+## 1. Purpose
+
+This document is a working log for troubleshooting scenarios used in the
+Jira IT Help Desk learning project.
+
+For each real exercise, record the symptoms, environment, diagnostic
+steps, findings, corrective actions, and verification results. Do not
+mark a problem as fixed unless the result has been tested.
+
+## 2. Troubleshooting Record Template
+
+Copy this section for each new scenario.
+
+### Ticket Reference
+
+-   **Jira ticket key:**
+-   **Request type:**
+-   **Date:**
+-   **Affected device or service:**
+-   **Reported by:** Use a test identity or anonymized name.
+
+### Reported Problem
+
+Describe what the user experienced, including exact error messages where
+possible.
+
+### Impact and Urgency
+
+-   **Impact:** One user / multiple users / business service
+-   **Urgency:** Low / Medium / High
+-   **Priority:** Based on the project's priority policy
+
+### Investigation
+
+  Step   Check performed   Result
+  ------ ----------------- --------
+  1                        
+  2                        
+  3                        
+
+### Root Cause
+
+Record the confirmed cause. If it is not known, write **Not yet
+identified** rather than guessing.
+
+### Action Taken
+
+Document the corrective action and any approvals required.
+
+### Verification
+
+Explain how you confirmed the service is working again. Include test
+results where appropriate, but remove sensitive information.
+
+### Resolution Summary
+
+Summarize the problem, action, verification, and outcome.
+
+### Follow-up
+
+Record any preventive action, escalation, or knowledge-base article that
+may help with future incidents.
+
+------------------------------------------------------------------------
+
+## 3. Example Scenario --- Network Connectivity
+
+**Reported problem:** A Windows workstation appears connected to Wi-Fi
+but cannot access required internet resources.
+
+**Possible investigation:** 1. Check adapter status. 2. Run
+`ipconfig /all`. 3. Check the default gateway. 4. Test gateway
+reachability. 5. Test DNS resolution with `nslookup`. 6. Compare
+settings with a known-working device or approved network configuration.
+
+**Possible corrective actions:** These depend on the findings. For
+example, correct an incorrect DNS setting only after confirming the
+approved DNS configuration.
+
+**Verification:** Confirm DNS resolution and access to the required work
+resources. Record the actual test results.
+
+This is an example procedure. It should not be recorded as a completed
+fix until performed and verified.
+
+## 4. Example Scenario --- Printer Support
+
+A user reports that an Epson L3110 printer cannot print.
+
+Potential checks: - Confirm the printer is powered on and connected. -
+Check USB or network connectivity, depending on the setup. - Check the
+operating system's printer queue. - Check CUPS status if the printer is
+managed by a Linux server. - Review printer errors and driver
+configuration. - Print a test page after making changes.
+
+For the user's separate Ubuntu Server homelab printer project, document
+the exact commands, configuration, and test results actually used. Do
+not assume every printer issue has the same cause.
+
+## 5. Documentation Best Practices
+
+-   Record facts, not assumptions.
+-   Include commands and meaningful output when safe.
+-   Remove passwords, private IP details where sensitive, usernames, and
+    personal data before publishing.
+-   Separate internal notes from customer-facing updates.
+-   Record what fixed the issue and how the fix was verified.
+-   Link recurring problems to a knowledge-base article when one exists.
